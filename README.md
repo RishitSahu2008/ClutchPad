@@ -1,5 +1,11 @@
 # ClutchPad 
 This is a 3*3 macropad that I have built for the hacklub's hackpad project. I plan to use this while gaming. It is my first pcb built hardware project.
+
+## Final Build
+<img width="990" height="990" alt="image" src="https://github.com/user-attachments/assets/fe0f2194-55d5-4779-b6c5-c70d0d05d135" />
+<img width="3486" height="3771" alt="image" src="https://github.com/user-attachments/assets/f050f028-bb4f-4359-a107-1f025ea24ad9" />
+Feels pretty good. Gonna grind for RR now. 
+
 ## CAD
 <img width="772" height="732" alt="image" src="https://github.com/user-attachments/assets/f5c53a24-f8e2-47f7-8be5-90859194e7f2" />
 <img width="632" height="667" alt="image" src="https://github.com/user-attachments/assets/7f3d99ce-7896-471e-9a05-7199f6d334d0" /> <img width="1082" height="712" alt="image" src="https://github.com/user-attachments/assets/2d22ba11-4b5f-446b-81ae-5df0f68cb201" />
